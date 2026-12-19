@@ -14,13 +14,16 @@ Plain HTML, CSS, and JavaScript — no framework or build step. Hosted on GitHub
 | `styles.css` | Colors, fonts, layout. The site is dark-only; all colors are at the top under `:root` |
 | `script.js` | Mobile menu, project filters, copy-email button, scroll fade-in |
 | `favicon.svg` | Browser tab icon |
+| `resume.pdf` | Published PDF résumé linked from the hero CTA |
+| `verify.mjs` | Zero-dependency static verification script (`node verify.mjs`) |
 
 ## Editing
 
 - **Add a project:** in `index.html`, find the comment `Add another project`, copy the template block, and fill it in. Set `data-cat` to any of `security ai systems web` so the filter buttons pick it up.
-- **Add a resume:** put `resume.pdf` in this folder and uncomment the Resume button in the hero.
+- **Add a resume:** replace `resume.pdf` in this folder to update the published résumé linked from the hero.
+- **Verify locally:** run `node verify.mjs` before committing to check landmarks, contrast, zero-CDN hygiene, links, filters, and accessibility basics.
 - **Experience:** each job is an `<li class="job">` in the `timeline` list in `index.html`; copy one to add another.
-- **Security+:** when you pass, change its status in the certifications list from `Expected December 2026` to `Earned 2026` and add `done` to its class.
+- **Security+:** when you pass, change its status in the certifications list from `In progress · Expected April 2027` to `Earned 2027` and add `done` to its class.
 
 ## Preview locally
 
