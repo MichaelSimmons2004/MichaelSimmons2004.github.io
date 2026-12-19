@@ -268,6 +268,7 @@ em { font-style: italic; }
 }
 .project-link svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .project-link:hover { text-decoration: underline; }
+.project-links { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 12px; }
 
 .detail-list {
   display: grid; gap: 20px 40px; margin-top: 28px; padding-top: 24px;

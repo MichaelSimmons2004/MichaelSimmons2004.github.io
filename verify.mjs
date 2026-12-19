@@ -235,11 +235,27 @@ const robotsExists = fs.existsSync(path.join(root, "robots.txt"));
 const robotsText = robotsExists ? read("robots.txt") : "";
 check("robots.txt exists", robotsExists);
 check(
-  "robots.txt allows crawling and sets Content-Signal",
+  "robots.txt allows crawling, sets Content-Signal, and links sitemap.xml",
   robotsExists &&
     /User-agent:\s*\*/i.test(robotsText) &&
     /Allow:\s*\//i.test(robotsText) &&
-    /Content-Signal:\s*search=yes,\s*ai-input=yes,\s*ai-train=no/i.test(robotsText)
+    /Content-Signal:\s*search=yes,\s*ai-input=yes,\s*ai-train=no/i.test(robotsText) &&
+    /Sitemap:\s*https:\/\/michaelsimmons2004\.github\.io\/sitemap\.xml/i.test(robotsText)
+);
+
+const sitemapExists = fs.existsSync(path.join(root, "sitemap.xml"));
+const sitemapText = sitemapExists ? read("sitemap.xml") : "";
+check(
+  "sitemap.xml exists and lists the live site URL",
+  sitemapExists &&
+    /<urlset\b/i.test(sitemapText) &&
+    /<loc>https:\/\/michaelsimmons2004\.github\.io\/<\/loc>/i.test(sitemapText)
+);
+
+check(
+  "ColdSnap card links to live ColdSnap Hub and ShipGate",
+  html.includes('href="https://coldsnap-hub.coldsnap-studio.workers.dev"') &&
+    html.includes('href="https://shipgate.coldsnap-studio.workers.dev"')
 );
 
 const llmsExists = fs.existsSync(path.join(root, "llms.txt"));
