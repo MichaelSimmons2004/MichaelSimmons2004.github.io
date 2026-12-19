@@ -38,3 +38,9 @@ git push
 ```
 
 The live site updates about a minute later.
+
+## Recent Changes & Status (2026-12)
+
+- **Wave 1 (`4c8abc9`):** Updated availability to "Available now", M.S. completion to April 2027, Security+ to "In progress · Expected April 2027", linked `resume.pdf` from the hero CTA, added 4 new project cards, removed external Google Fonts (zero-CDN), and hardened WCAG 2.2 AA compliance.
+- **Wave 2 follow-up (`cec44ed`):** Added Cloudflare Pages `_headers` (strict CSP & security headers), `robots.txt` with `Content-Signal`, `llms.txt`, and verification checks (`node verify.mjs` — `32/32` pass). Audited with ShipGate `--profile portfolio` (`99/100` — only 1 low advisory: `robots.txt` missing `Sitemap:` directive).
+- **Reminder:** Regenerate `resume.pdf` dates (currently from Dec 2) when ready to publish an updated résumé.
