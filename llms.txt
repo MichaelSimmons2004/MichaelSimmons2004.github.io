@@ -1,0 +1,40 @@
+# Michael Simmons
+
+> Software and Cybersecurity Engineer. M.S. candidate in Cybersecurity Engineering at Auburn University (expected April 2027) with experience in secure application development, machine learning systems, and satellite flight software. Available now for full-time and internship roles.
+
+## Profile
+
+- Location: Auburn, Alabama
+- Work authorization: U.S. citizen; eligible for security clearance
+- Focus areas: Application security, AI/ML systems, space and real-time systems
+- Primary languages: Python, C++ (also C, Java, TypeScript, C#, Zig, SQL, Bash, Ruby, MIPS assembly)
+
+## Links
+
+- [Portfolio](https://michaelsimmons2004.github.io/)
+- [Resume (PDF)](https://michaelsimmons2004.github.io/resume.pdf)
+- [GitHub](https://github.com/MichaelSimmons2004)
+- [LinkedIn](https://www.linkedin.com/in/michael-simmons-b70673218)
+- [Transcript Layouts Library](https://github.com/MichaelSimmons2004/transcript-layouts)
+- [Hearth Source](https://github.com/MichaelSimmons2004/Projects/tree/main/Clih%20Bot)
+- [Email](mailto:michaelpersonal0422@gmail.com)
+
+## Experience
+
+- Graduate Teaching Assistant, Auburn University (Aug 2025 – Present): Fundamentals of Computing II (Java); previously Intro to CS and Software Engineering (Python); leads weekly labs/office hours for 40+ students.
+- Advancement IT Analyst, Auburn University, Office of Advancement (May 2026 – Aug 2026): Salesforce workflows, automation, data management, and hardware/software/network support.
+- Software Developer, Alabama CubeSat Initiative (Aug 2025 – Dec 2025): Lightweight CMA-ES autonomous agent, secure IPC APIs, AES telemetry encryption, and fault-resilience testing.
+- CDHS Programmer, Auburn University Student Space Program (Aug 2023 – Aug 2024): Production Python satellite data pipelines and GraphQL telemetry interface.
+- Software Developer, Aerospace Organization, Auburn University (Nov 2023 – May 2024): VR and large-scale compute integration for space mission simulation.
+
+## Featured Projects
+
+- Transcript Parser (AACRAO pilot): Local Flask app and CLI converting academic transcript PDFs to structured data and 1EdTech CLR 2.0 credentials; 489 automated tests.
+- Mixture-of-Experts Inference on Consumer GPUs: Runs MoE LLMs up to 125B parameters on a single 12–24 GB consumer GPU (~13.1–13.6 tok/s on 125B with RTX 4070); 175 automated tests.
+- Waypoint (formerly LifeCal): Invite-only full-stack calendar, task, and habit PWA (~58,000 lines TypeScript, 88+ migrations, PostgreSQL RLS, OAuth 2.0, SSRF protection, 94 Vitest suites).
+- Hearth: Open-source privacy-focused local desktop AI assistant (FastAPI, Gradio, Fernet-encrypted settings, OCR/CV, CDP browser control).
+
+## Education
+
+- M.S., Cybersecurity Engineering — Auburn University (Jan 2026 – April 2027, expected)
+- B.S., Computer Science, Cum Laude — Auburn University (December 2025), Undergraduate Certificate in AI Engineering

@@ -213,7 +213,47 @@ check(
   failingContrast.length ? failingContrast.join(", ") : `${textPairs.length} pairs checked`
 );
 
-// 8. Non-empty filter counts sanity print
+// 8. Cloudflare Pages _headers, robots.txt, and llms.txt checks
+const headersExists = fs.existsSync(path.join(root, "_headers"));
+const headersText = headersExists ? read("_headers") : "";
+check("_headers exists", headersExists);
+check(
+  "_headers contains strict security headers",
+  headersExists &&
+    /Content-Security-Policy:/i.test(headersText) &&
+    /frame-ancestors\s+'none'/i.test(headersText) &&
+    /object-src\s+'none'/i.test(headersText) &&
+    !/unsafe-eval/i.test(headersText) &&
+    /X-Content-Type-Options:\s*nosniff/i.test(headersText) &&
+    /Strict-Transport-Security:\s*max-age=31536000;\s*includeSubDomains/i.test(headersText) &&
+    /Referrer-Policy:\s*strict-origin-when-cross-origin/i.test(headersText) &&
+    /Permissions-Policy:/i.test(headersText) &&
+    /X-Frame-Options:\s*DENY/i.test(headersText)
+);
+
+const robotsExists = fs.existsSync(path.join(root, "robots.txt"));
+const robotsText = robotsExists ? read("robots.txt") : "";
+check("robots.txt exists", robotsExists);
+check(
+  "robots.txt allows crawling and sets Content-Signal",
+  robotsExists &&
+    /User-agent:\s*\*/i.test(robotsText) &&
+    /Allow:\s*\//i.test(robotsText) &&
+    /Content-Signal:\s*search=yes,\s*ai-input=yes,\s*ai-train=no/i.test(robotsText)
+);
+
+const llmsExists = fs.existsSync(path.join(root, "llms.txt"));
+const llmsText = llmsExists ? read("llms.txt") : "";
+check("llms.txt exists", llmsExists);
+check(
+  "llms.txt has H1 title, summary blockquote, and markdown links",
+  llmsExists &&
+    /^#\s+Michael Simmons/m.test(llmsText) &&
+    /^>\s+\S+/m.test(llmsText) &&
+    /\[[^\]]+\]\(https?:\/\/[^)]+\)/.test(llmsText)
+);
+
+// 9. Non-empty filter counts sanity print
 console.log("\nFilter counts:");
 for (const filter of filterButtons) {
   const count =
