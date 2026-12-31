@@ -252,6 +252,26 @@
           <p class="note">Private repository; the application is invitation-only.</p>
         </article>
 
+        <article class="project featured-card" data-cat="web systems">
+          <p class="label">Tabletop game platform · In development</p>
+          <h3>MapMaker Tabletop</h3>
+          <p class="summary">
+            A browser-based platform for running fifth-edition role-playing games on living maps. Game masters build
+            a world that zooms from continents to towns, dungeons, and building interiors, then play on it with their
+            group, online or at one table. It began as a map editor and has grown into a full virtual tabletop.
+          </p>
+          <dl class="detail-list">
+            <div><dt>Live play</dt><dd>Animated tokens and weather, line-of-sight lighting and fog of war, doors that open to light and movement, initiative and condition tracking, spell-area templates, and a separate player screen.</dd></div>
+            <div><dt>Rules</dt><dd>Character creation and level-up, a searchable compendium, dice, encounter balancing, and a homebrew editor, built on the openly licensed SRD 5.2.1.</dd></div>
+            <div><dt>Solo and co-op</dt><dd>A rules-based Game Director runs sessions without a game master, using 112 original story events and no AI model.</dd></div>
+            <div><dt>Multiplayer</dt><dd>Real-time rooms on Cloudflare Durable Objects and WebSockets. The server rolls the dice, and hidden information is removed from maps before they are shared with players.</dd></div>
+            <div><dt>World building</dt><dd>Seeded generators for worlds, towns, dungeons, and interiors, with export to PNG, SVG, PDF, and the Universal VTT format.</dd></div>
+            <div><dt>Quality</dt><dd>More than 2,000 automated tests. The application works offline, saving to the browser, with optional cloud sync.</dd></div>
+          </dl>
+          <p class="tech">TypeScript · React 19 · Canvas · Web Workers · Cloudflare Workers · D1 · Durable Objects · Vitest</p>
+          <p class="note">Private repository; not yet publicly released.</p>
+        </article>
+
         <article class="project featured-card" data-cat="ai security">
           <div class="project-top">
             <p class="label">Open source · Desktop application</p>
@@ -277,18 +297,6 @@
       </div>
 
       <div class="project-grid">
-        <article class="project" data-cat="web systems">
-          <p class="label">Team of two · In early development</p>
-          <h3>Tabletop Platform</h3>
-          <p>
-            An online virtual tabletop for playing fifth-edition role-playing games with a game master and a party.
-            A headless, server-authoritative engine is kept separate from the interface, so the server decides what
-            each player can see. I proposed the technology stack, designed the first feature, and am responsible for
-            the application shell and interface design system.
-          </p>
-          <p class="tech">TypeScript · Node.js · pnpm workspaces · Vitest · GitHub Actions</p>
-        </article>
-
         <article class="project" data-cat="systems security">
           <p class="label">Cloud infrastructure · Team project</p>
           <h3>Multi-Node OpenStack Cloud</h3>

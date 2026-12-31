@@ -34,7 +34,7 @@
 - Waypoint: Invite-only full-stack calendar, task, and habit PWA (78,000+ lines of TypeScript including tests, 95 migrations, PostgreSQL RLS, OAuth 2.0, SSRF protection, 1,450+ unit tests).
 - Hearth: Open-source privacy-focused local desktop AI assistant (FastAPI, Gradio, Fernet-encrypted settings, OCR/CV, CDP browser control).
 - Multi-Node OpenStack Cloud (team project): Six Ubuntu VMs with Kolla-Ansible, Docker, Ceph, segmented networks, and TLS.
-- Tabletop Platform (team of two, early development): Server-authoritative virtual tabletop in TypeScript.
+- MapMaker Tabletop (in development): Browser-based virtual tabletop for fifth-edition games with multi-scale maps, live play, SRD 5.2.1 rules, multiplayer on Cloudflare Durable Objects, and 2,000+ automated tests.
 
 ## Education
 
