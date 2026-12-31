@@ -171,6 +171,10 @@ check(
 // 6. Accessibility & CSS/JS hygiene checks
 check("styles.css includes prefers-reduced-motion", /@media\s*\(\s*prefers-reduced-motion\s*:\s*reduce\s*\)/i.test(css));
 check("styles.css includes :focus-visible", /:focus-visible\b/.test(css));
+check(
+  "Filtered-out grid cards stay hidden (grid layout rule must skip [hidden])",
+  !/\.project-grid \.project\s*\{[^}]*display:/.test(css) && /\.project\[hidden\]\s*\{\s*display:\s*none/.test(css)
+);
 check("styles.css includes @media print", /@media\s+print\b/.test(css));
 check("No innerHTML/outerHTML/document.write in script.js", !/\b(innerHTML|outerHTML|document\.write)\b/.test(js));
 check("Live region (aria-live=\"polite\") present", /aria-live="polite"/i.test(html));
@@ -253,8 +257,8 @@ check(
 );
 
 check(
-  "ColdSnap card links to live ColdSnap Hub and ShipGate",
-  html.includes('href="https://coldsnap-hub.coldsnap-studio.workers.dev"') &&
+  "ColdSnap card links to ShipGate, not the offline ColdSnap Hub",
+  !html.includes("coldsnap-hub.coldsnap-studio.workers.dev") &&
     html.includes('href="https://shipgate.coldsnap-studio.workers.dev"')
 );
 
