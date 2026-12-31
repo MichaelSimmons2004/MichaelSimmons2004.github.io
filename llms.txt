@@ -7,7 +7,7 @@
 - Location: Auburn, Alabama
 - Work authorization: U.S. citizen; eligible for security clearance
 - Focus areas: Application security, AI/ML systems, space and real-time systems
-- Primary languages: Python, C++ (also C, Java, TypeScript, C#, SQL, Bash, Ruby, MIPS assembly)
+- Primary language: Python (also C, Java, TypeScript, C#, SQL, Bash, Ruby, MIPS assembly)
 
 ## Links
 
